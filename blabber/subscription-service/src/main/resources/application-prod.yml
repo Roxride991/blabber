@@ -1,0 +1,15 @@
+server:
+  port: ${SERVER_PORT:8081}
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://root:root@mongodb:27017/subscription_db?authSource=admin}
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+
+app:
+  kafka:
+    topic: "create-post-topic"
+    groupId: "create-post-group-id"
+
+

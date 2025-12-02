@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.42/8365263844ebb62398e0dc33057ba10ba472d3b8/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="blabber.subscription-service.main" />
+        <module name="blabber.core.main" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="blabber.main" target="21" />
+      <module name="blabber.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="blabber.core" options="-parameters" />
+      <module name="blabber.core.main" options="-parameters" />
+      <module name="blabber.core.test" options="-parameters" />
+      <module name="blabber.main" options="-parameters" />
+      <module name="blabber.subscription-service" options="-parameters" />
+      <module name="blabber.subscription-service.main" options="-parameters" />
+      <module name="blabber.subscription-service.test" options="-parameters" />
+      <module name="blabber.test" options="-parameters" />
+      <module name="core" options="-parameters" />
+      <module name="core.main" options="-parameters" />
+      <module name="core.test" options="-parameters" />
+      <module name="subscription-service" options="-parameters" />
+      <module name="subscription-service.main" options="-parameters" />
+      <module name="subscription-service.test" options="-parameters" />
+    </option>
+  </component>
+</project>

@@ -1,0 +1,3 @@
+# Project exclude paths
+/blabber/.gradle/
+/blabber/build/
